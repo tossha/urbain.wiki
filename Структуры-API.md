@@ -2,10 +2,10 @@
 * id (int) — ID системы отсчёта
 * type (int) — тип системы отсчёта, константа
 * config (object) — все данные необходимые для полного описания системы отсчёта, зависит от типа:
-* * При type == INERTIAL_ECLIPTIC (1)
-* * * origin (int) — ID объекта в центре системы отсчёта
-* * При type == INERTIAL_BODY_EQUATORIAL (2)
-* * * origin (int) — ID объекта в центре системы отсчёта
+** При type == INERTIAL_ECLIPTIC (1)
+*** origin (int) — ID объекта в центре системы отсчёта
+** При type == INERTIAL_BODY_EQUATORIAL (2)
+*** origin (int) — ID объекта в центре системы отсчёта
 * * При type == INERTIAL_BODY_FIXED (3)
 * * * origin (int) — ID объекта в центре системы отсчёта
 * * При type == INERTIAL_TOPOCENTRIC (4)
