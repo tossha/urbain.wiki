@@ -6,6 +6,9 @@
     "success": true,
     "response": <тело ответа>
 }
+```
+или:
+```
 {
     "success": false,
     "error": "Текст ошибки"
