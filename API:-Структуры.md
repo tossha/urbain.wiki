@@ -50,12 +50,12 @@
     * elements (array) — кеплеровы элементы орбиты
   * при type == "keplerian_array":
     * referenceFrame (int) — идентификатор системы отсчёта
-    * elements_array (array) — массив кеплеровых элементов орбит
+    * elementsArray (array) — массив кеплеровых элементов орбит
   * при type == "keplerian_precessing_array":
     * referenceFrame (int) — идентификатор системы отсчёта
     * radius (float) — экваториальный радиус тела
     * j2 (float) — второй динамический фактор формы тела
-    * elements_array (array) — массив кеплеровых элементов орбит
+    * elementsArray (array) — массив кеплеровых элементов орбит
   * при type == "composite" массив траекторий
 
 ## Объект
