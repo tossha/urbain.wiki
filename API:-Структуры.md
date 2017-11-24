@@ -15,13 +15,9 @@
     * height (float) — высота над поверхностью
   * При type == ICRF (5)
     * нет параметров
-  * При type == J2000_EQUATORIAL (6)
-    * нет параметров
-  * При type == J2000_ECLIPTIC (7)
-    * нет параметров
-  * При type == BODY_FIXED (8)
+  * При type == BODY_FIXED (6)
     * origin (int) — ID объекта в центре системы отсчёта
-  * При type == TOPOCENTRIC (9)
+  * При type == TOPOCENTRIC (7)
     * origin (int) — ID объекта в центре системы отсчёта
     * lat (float) — широта
     * lon (float) — долгота
