@@ -47,6 +47,9 @@
     * trailPeriod (float) — длина следа в секундах
     * referenceFrame (int) — ID системы отсчёта, в которой отображается траектория
 * data — данные. формат зависит от типа траектории:
+  * при type == "static":
+    * referenceFrame (int) — идентификатор системы отсчёта
+    * position (array) — массив из трёх элементов: x, y, z
   * при type == "keplerian":
     * referenceFrame (int) — идентификатор системы отсчёта
     * elements (array) — кеплеровы элементы орбиты
