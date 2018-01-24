@@ -73,6 +73,7 @@
 
 ## Объект
 * id (int) — идентификатор объекта
+* type (int) — типа объекта (от 0 до 8, см. класс EphemerisObject)
 * name (string) — имя объекта
 * trajectory (object) — траектория объекта
 
