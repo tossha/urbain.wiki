@@ -85,6 +85,8 @@
 * physical (object) — физические характеристики тела
   * radius (float) — радиус тела
   * mu (float) — гравитационный параметр тела
+  * j2 (float) — параметр J2 тела
+  * eqRadius (float) — экваториальный радиус тела
 * visual (object) — данные для отображения тела
   * radius (float) — отображаемый радиус тела
   * texture (string) — текстура
