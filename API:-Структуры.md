@@ -16,9 +16,26 @@
   * j2 (float) — параметр J2 тела
   * eqRadius (float) — экваториальный радиус тела
 * visual (object) — данные для отображения тела
-  * radius (float) — отображаемый радиус тела
-  * texture (string) — текстура
-  * color (string) — цвет
+  * model (string) — название визуальной модели
+  * config (object) — настройки и данные для визуальной модели
+    * при model == "basic":
+      * radius (float) — радиус отображаемой сферы
+      * texturePath (string) — текстура
+      * color (string) — цвет
+    * при model == "light":
+      * radius (float) — радиус отображаемой сферы
+      * texturePath (string) — текстура
+      * color (string) — цвет
+      * lightColor (string) — hexadecimal color of the light. Default is 0xffffff (white)
+      * lightIntensity (string) — numeric value of the light's strength/intensity. Default is 1.
+      * lightDistance (string) — maximum range of the light. Default is 0 (no limit).
+      * lightDecay (string) —  the amount the light dims along the distance of the light. Default is 1.
+    * при model == "rings":
+      * radius (float) — радиус отображаемой сферы
+      * texturePath (string) — текстура
+      * ringsColorMapPath (string) — текстура колец
+      * ringsAlphaMapPath (string) — альфа-канал колец
+      * color (string) — цвет
 
 Пример Тела: Земля.
 
