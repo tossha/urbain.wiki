@@ -33,6 +33,7 @@
     * при model == "rings":
       * radius (float) — радиус отображаемой сферы
       * texturePath (string) — текстура
+      * ringsRadius (float) — радиус колец
       * ringsColorMapPath (string) — текстура колец
       * ringsAlphaMapPath (string) — альфа-канал колец
       * color (string) — цвет
